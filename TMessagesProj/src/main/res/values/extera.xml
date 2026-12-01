@@ -12,8 +12,8 @@
 -->
 
 <resources>
-    <string name="exteraAppName" translatable="false">exteraGram</string>
-    <string name="Preferences">exteraGram Preferences</string>
+    <string name="exteraAppName" translatable="false">DuckGram</string>
+    <string name="Preferences">DuckGram Preferences</string>
 
     <!-- Main Menu -->
     <string name="Links">Links</string>
