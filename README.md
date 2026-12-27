@@ -9,7 +9,7 @@
   <a href="https://github.com/exteraSquad/exteraGram">exteraGram</a>,
   which builds upon the
   <a href="https://github.com/DrKLO/Telegram">official Telegram for Android source code</a>.
-</p>
+
   
 </p>
 
@@ -64,7 +64,7 @@ ARM build. `beta` is a universal ARM build with beta naming.
    Maps key in the [Google Cloud console](https://console.cloud.google.com/google/maps-apis/credentials).
    Do not ship builds with someone else's keys.
 3. [Generate a signing key](https://developer.android.com/studio/publish/app-signing#generate-key)
-   and save the keystore as 'TMessagesProj/config/DuckGram.jks`. Debug builds are signed with it
+   and save the keystore as `TMessagesProj/config/DuckGram.jks`. Debug builds are signed with it
    too.
 4. Build:
    ```bash
