@@ -5,12 +5,11 @@
 <h1 align="center">DuckGram</h1>
 
 <p align="center">
-  A third-party Telegram client for Android, built on the
-  <a 
-DuckGram is an Android Telegram client based on
-<a href="https://github.com/exteraSquad/exteraGram">exteraGram</a>,
-which builds upon the
-<a href="https://github.com/DrKLO/Telegram">official Telegram for Android source code</a>.
+  DuckGram is an Android Telegram client based on
+  <a href="https://github.com/exteraSquad/exteraGram">exteraGram</a>,
+  which builds upon the
+  <a href="https://github.com/DrKLO/Telegram">official Telegram for Android source code</a>.
+</p>
   
 </p>
 
